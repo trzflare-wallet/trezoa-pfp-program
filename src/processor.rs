@@ -18,7 +18,7 @@ use solana_program::{
 
 use std::convert::TryInto;
 
-use spl_token::state::{ Account as TokenAccount, Mint as MintAccount };
+use tpl_token::state::{ Account as TokenAccount, Mint as MintAccount };
 
 use mpl_token_metadata::{
     accounts::Metadata,

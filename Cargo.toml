@@ -1,5 +1,5 @@
 [package]
-name = "solana-pfp-program"
+name = "trezoa-pfp-program"
 version = "0.1.0"
 edition = "2021"
 license = "WTFPL"
@@ -9,11 +9,11 @@ publish = false
 no-entrypoint = []
 
 [dependencies]
-solana-program = "1.17.0"
+trezoa-program = "1.17.0"
 thiserror = "1.0.30"
-spl-token = { version = "4.0.0", features = ["no-entrypoint"] }
+tpl-token = { version = "4.0.0", features = ["no-entrypoint"] }
 arrayref = "0.3.6"
-mpl-token-metadata = "4.0.0"
+tpl-token-metadata = "4.0.0"
 
 [lib]
 crate-type = ["cdylib", "lib"]
